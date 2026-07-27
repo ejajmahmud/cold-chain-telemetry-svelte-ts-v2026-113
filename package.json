@@ -1,0 +1,13 @@
+{
+  "name": "cold-chain-telemetry-svelte-ts-v2026-113",
+  "version": "1.0.0",
+  "description": "Logistics Cold Chain Telemetry built with TypeScript / SvelteKit App",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 0"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
